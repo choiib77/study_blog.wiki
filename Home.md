@@ -1,10 +1,29 @@
 # 강의내용 필기 정리
 
-### 폴더 안에 프로젝트 생성
+## 폴더 안에 프로젝트 생성
 ```
  - powerShell : npm create vite@latest
  - 프로젝트 명 입력 -> 언어 선택 -> cd 프로젝트명 -> npm install -> vscode로 열기 npm run dev
 ```
+
+## map()
+```
+[1,2,3].map(function(e){
+ return ''
+})
+1. array 자료 갯수만큼 함수 안의 코드 실행해줌
+2. 함수의 파라미터는 array 안에 있던 자료임
+3. return에 뭐 적으면 array 담아줌
+```
+
+## props 
+```
+부모 -> 자식 state 전송하는 법
+1. <자식컴포넌트 작명={state이름}>
+2. props 파라미터 등록 후 props.작명 사용
+```
+
+## 기타
 
 ```
 * 원래 자바스크립트는 브라우저에서만 실행가능
@@ -29,21 +48,4 @@
 상위 html로 퍼지는 이벤트 버블링을 막고싶으면
 e.stopPropagation()
 
-```
-
-### map()
-```
-[1,2,3].map(function(e){
- return ''
-})
-1. array 자료 갯수만큼 함수 안의 코드 실행해줌
-2. 함수의 파라미터는 array 안에 있던 자료임
-3. return에 뭐 적으면 array 담아줌
-```
-
-### props 
-```
-부모 -> 자식 state 전송하는 법
-1. <자식컴포넌트 작명={state이름}>
-2. props 파라미터 등록 후 props.작명 사용
 ```
